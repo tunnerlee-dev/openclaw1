@@ -1,0 +1,5 @@
+# 政府標案監控排程
+# 每天早上 9:00 和下午 15:00 執行
+
+0 9 * * * /home/node/.openclaw/workspace/automation/tender/check_tenders.sh >> /home/node/.openclaw/workspace/automation/tender/logs/cron.log 2>&1
+0 15 * * * /home/node/.openclaw/workspace/automation/tender/check_tenders.sh >> /home/node/.openclaw/workspace/automation/tender/logs/cron.log 2>&1
